@@ -2,9 +2,9 @@
   "verzija": 2,
   "opis": "Aplikacija za plaću",
   "aplikacija": {
-    "verzija": "3.12",
+    "verzija": "3.13",
     "link": "https://github.com/hepnime/hepnime-pravila/releases/latest/download/HEPniME-placa.apk",
-    "novo": "Gumb za anonimni prijedlog poboljšanja i udio olakšice za dijete u koracima po 0,01."
+    "novo": "Točnija naknada za blagdan i plaćeni dopust prema uvezenim platnim listama."
   },
   "prijedlozi": {
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSTRhACIgrXmUZXfUKFaI6PcHguCYKUlmaVg49PMmHXhRtVw/formResponse",
