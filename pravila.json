@@ -2,9 +2,9 @@
   "verzija": 2,
   "opis": "Aplikacija za plaću",
   "aplikacija": {
-    "verzija": "3.13",
+    "verzija": "3.15",
     "link": "https://github.com/hepnime/hepnime-pravila/releases/latest/download/HEPniME-placa.apk",
-    "novo": "Točnija naknada za blagdan i plaćeni dopust prema uvezenim platnim listama."
+    "novo": "Novi kalendar na jednom ekranu, brojač godišnjeg i zahtjev e-mailom."
   },
   "prijedlozi": {
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSTRhACIgrXmUZXfUKFaI6PcHguCYKUlmaVg49PMmHXhRtVw/formResponse",
